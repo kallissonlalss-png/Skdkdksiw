@@ -1,1 +1,7 @@
-
+{
+  "mcpServers": {
+    "rustudio": {
+      "serverUrl": "https://web.rustudio.org/__mcp/074c4c0794569627"
+    }
+  }
+}
